@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    
+    /* Layout de columna para header, contenedor y footer */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+/* Estilo para header y footer */
+.fondo {
+    background-color: #0d6efd;
+    width: 100%;
+    padding: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.text-white {
+    color: #ffffff;
+}
+
+.text-center {
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+    font-weight: normal;
+}
+
+/* Contenedor del visor 360° */
+#container_principal {
+    width: 90%;
+    max-width: 1000px;
+    height: 550px;
+    margin: 20px 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Botón personalizado  */
+.btn-salir {
+    margin-bottom: 20px;
+    padding: 12px 24px;
+    background-color: #e74c3c;
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-salir:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
